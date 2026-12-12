@@ -118,3 +118,22 @@ nav {
     padding: 0 1rem;
   }
 }
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.card {
+  flex: 1 1 250px;
+  background: #ffffff;
+  padding: 1.25rem;
+  border-radius: 8px;
+}
+
+.card h2 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
