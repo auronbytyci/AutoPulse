@@ -194,3 +194,19 @@ input[type="range"] {
   font-size: 2rem;
   margin-bottom: 0.5rem;
 }
+
+.button {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.6rem 1.2rem;
+  background: #0f172a;
+  color: #f8fafc;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+.button:hover {
+  background: #38bdf8;
+  color: #0f172a;
+}
