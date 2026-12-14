@@ -11,13 +11,19 @@ fuelForm.addEventListener("submit", function (event) {
   event.preventDefault();
 
   const liters = parseFloat(document.getElementById("liters").value);
+  const odometer = parseFloat(document.getElementById("odometer").value);
   const km = parseFloat(slider.value);
 
-  if (isNaN(liters) || liters <= 0 || km <= 0) {
-    result.textContent = "Enter the liters and move the slider above 0 km.";
+  if (isNaN(liters) || isNaN(odometer) || liters <= 0 || km <= 0) {
+    result.className = "message error";
+    result.textContent = "Enter the liters and your odometer, and move the slider above 0 km.";
     return;
   }
 
   const consumption = (liters / km) * 100;
-  result.textContent = "Fuel consumption: " + consumption.toFixed(2) + " L/100 km";
+  const newOdometer = odometer + km;
+
+  result.className = "message success";
+  result.innerHTML = "Fuel consumption: " + consumption.toFixed(2) + " L/100 km<br>" +
+                     "Odometer after this trip: " + newOdometer + " km";
 });
