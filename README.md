@@ -7,25 +7,27 @@ This is Phase 1 of our university web design project (HTML, CSS and JavaScript).
 ## Team
 
 - Auron
-- Elendion (login.html, register.html, auth.js)
+- Elendion
 
 ## Pages
 
-- `index.html`: home page with feature cards
+- `index.html`: home page with feature cards and a link to the service form
 - `services.html`: form and table for service logs
-- `fuel.html`: fuel and odometer page
-- `login.html`: login page
-- `register.html`: registration page
+- `fuel.html`: fuel calculator with a distance slider
+- `login.html`: login form
+- `register.html`: registration form
 
 ## Files
 
-- `style.css`: styles for all pages (layout, navigation, forms, responsive design)
+- `style.css`: styles for all pages (layout, navigation, forms, cards, responsive design)
 - `services.js`: adds a new row to the service log table when the form is submitted
+- `fuel.js`: updates the slider value live and calculates fuel consumption (L/100 km)
+- `auth.js`: checks the login and register forms (empty fields, matching passwords)
 
 ## Who did what
 
-- Auron: `index.html`, `services.html`, `style.css`, `services.js`
-- Elendion: `fuel.html`, `login.html`, `register.html`
+- Auron: `index.html`, `services.html`, `fuel.html`, `style.css`, `services.js`, `fuel.js`
+- Elendion: `login.html`, `register.html`, `auth.js`
 
 ## How to run
 
