@@ -7,7 +7,7 @@ This is Phase 1 of our university web design project (HTML, CSS and JavaScript).
 ## Team
 
 - Auron
-- Elendion
+- Elendion (login.html, register.html, auth.js)
 
 ## Pages
 
